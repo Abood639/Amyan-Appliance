@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <script>document.documentElement.classList.add('js')</script>
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Amyan Appliance Service | Appliance Repair Seminole FL</title>
+    <meta name="description" content="Top-rated appliance repair in Seminole, FL. Amyan Appliance Service handles refrigerators, ovens, washers, dryers, and more. Call 727-386-6594 for expert, same-day repairs." />
+    <meta property="og:title" content="Amyan Appliance Service | Appliance Repair Seminole FL" />
+    <meta property="og:description" content="Top-rated appliance repair in Seminole, FL. Amyan Appliance Service handles refrigerators, ovens, washers, dryers, and more. Call 727-386-6594 for expert, same-day repairs." />
+    <meta property="og:type" content="website" />
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  </head>
+  <body>
+    <!-- Atmospheric Glows -->
+    <div class="glow glow-1"></div>
+    <div class="glow glow-2"></div>
+    <div class="glow glow-3"></div>
+
+    <!-- Background Animation Container -->
+    <div id="animation-container">
+      <svg id="bg-wrenches" viewBox="0 0 1000 1000" preserveAspectRatio="xMidYMid slice" width="100%" height="100%">
+        <defs>
+          <g id="small-wrench">
+            <!-- Handle -->
+            <rect x="-8" y="-70" width="16" height="140" fill="#ffffff" rx="4"/>
+            <!-- Box end (bottom) -->
+            <path d="M 0 56 A 24 24 0 1 1 0 104 A 24 24 0 1 1 0 56 Z M 0 68 A 12 12 0 1 0 0 92 A 12 12 0 1 0 0 68 Z" fill="#ffffff" fill-rule="evenodd"/>
+            <!-- Open end (top) -->
+            <path d="M 0 -106 A 26 26 0 1 1 0 -54 A 26 26 0 1 1 0 -106 Z M -12 -110 L 12 -110 L 12 -75 L -12 -75 Z" fill="#ffffff" fill-rule="evenodd"/>
+          </g>
+        </defs>
+        
+        <!-- Generate 12 small wrenches randomly scattered -->
+        <g transform="translate(150, 100) scale(0.2) rotate(15)"><g class="spin-wrench"><use href="#small-wrench"/></g></g>
+        <g transform="translate(800, 150) scale(0.3) rotate(-45)"><g class="spin-wrench"><use href="#small-wrench"/></g></g>
+        <g transform="translate(400, 300) scale(0.25) rotate(90)"><g class="spin-wrench"><use href="#small-wrench"/></g></g>
+        <g transform="translate(900, 450) scale(0.15) rotate(180)"><g class="spin-wrench"><use href="#small-wrench"/></g></g>
+        <g transform="translate(200, 500) scale(0.2) rotate(-15)"><g class="spin-wrench"><use href="#small-wrench"/></g></g>
+        <g transform="translate(700, 650) scale(0.25) rotate(60)"><g class="spin-wrench"><use href="#small-wrench"/></g></g>
+        <g transform="translate(350, 800) scale(0.18) rotate(120)"><g class="spin-wrench"><use href="#small-wrench"/></g></g>
+        <g transform="translate(850, 850) scale(0.22) rotate(-90)"><g class="spin-wrench"><use href="#small-wrench"/></g></g>
+        <g transform="translate(50, 400) scale(0.28) rotate(45)"><g class="spin-wrench"><use href="#small-wrench"/></g></g>
+        <g transform="translate(550, 150) scale(0.2) rotate(-60)"><g class="spin-wrench"><use href="#small-wrench"/></g></g>
+        <g transform="translate(100, 800) scale(0.24) rotate(75)"><g class="spin-wrench"><use href="#small-wrench"/></g></g>
+        <g transform="translate(600, 900) scale(0.15) rotate(-120)"><g class="spin-wrench"><use href="#small-wrench"/></g></g>
+      </svg>
+    </div>
+
+    <!-- Header / Navigation -->
+    <header class="header">
+      <div class="container header__container">
+        <a href="#home" class="logo" data-route="home">
+          Amyan Appliance
+        </a>
+        
+        <nav class="nav" id="main-nav">
+          <ul class="nav__list">
+            <li class="nav__item">
+              <a href="#services" class="nav__link" data-route="services">
+                Services
+                <svg width="10" height="6" viewBox="0 0 10 6" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M1 1L5 5L9 1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </a>
+              <div class="dropdown-menu">
+                <div class="dropdown-col">
+                  <h4 class="dropdown-col__title">Kitchen</h4>
+                  <a href="#services" class="dropdown-link" data-route="services">
+                    <span class="dropdown-link__title">Refrigerators</span>
+                    <span class="dropdown-link__desc">Cooling issues, ice makers, and seals.</span>
+                  </a>
+                  <a href="#services" class="dropdown-link" data-route="services">
+                    <span class="dropdown-link__title">Ovens & Stoves</span>
+                    <span class="dropdown-link__desc">Heating elements, igniters, controls.</span>
+                  </a>
+                </div>
+                <div class="dropdown-col">
+                  <h4 class="dropdown-col__title">Laundry & More</h4>
+                  <a href="#services" class="dropdown-link" data-route="services">
+                    <span class="dropdown-link__title">Washers & Dryers</span>
+                    <span class="dropdown-link__desc">Spin cycles, drainage, heating fixes.</span>
+                  </a>
+                  <a href="#services" class="dropdown-link" data-route="services">
+                    <span class="dropdown-link__title">Dishwashers</span>
+                    <span class="dropdown-link__desc">Leaking, draining, or cleaning issues.</span>
+                  </a>
+                </div>
+              </div>
+            </li>
+            <li class="nav__item">
+              <a href="#serviceareas" class="nav__link" data-route="serviceareas">Service Areas</a>
+            </li>
+            <li class="nav__item">
+              <a href="#about" class="nav__link" data-route="about">About Us</a>
+            </li>
+            <li class="nav__item">
+              <a href="#contact" class="nav__link" data-route="contact">Contact Us</a>
+            </li>
+          </ul>
+        </nav>
+
+        <div class="header__actions">
+          <a href="tel:+17273866594" class="btn btn--primary">Call 727-386-6594</a>
+        </div>
+
+        <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Main Content Area -->
+    <main id="app-content">
+      <!-- Dynamic content injected here -->
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer__grid">
+          <div>
+            <div class="footer__logo logo">
+              Amyan Appliance Service
+            </div>
+            <p class="footer__desc">
+              Fixing Florida's Appliances, One Home at a Time. Direct, simple, and honest repair services.
+            </p>
+            <p class="footer__desc" style="font-size: 0.85rem; opacity: 0.8; margin-top: 12px;">
+              <strong>Seminole Office:</strong><br>
+              Serving Seminole, Largo, St. Pete, Clearwater<br>
+              <strong>Phone:</strong> <a href="tel:+17273866594" style="color: var(--primary-color);">(727) 386-6594</a>
+            </p>
+          </div>
+
+          <div>
+            <h3 class="footer__col-title">Services</h3>
+            <ul class="footer__list">
+              <li class="footer__item"><a href="#services" data-route="services" class="footer__link">Refrigerators</a></li>
+              <li class="footer__item"><a href="#services" data-route="services" class="footer__link">Ovens & Stoves</a></li>
+              <li class="footer__item"><a href="#services" data-route="services" class="footer__link">Washers & Dryers</a></li>
+              <li class="footer__item"><a href="#services" data-route="services" class="footer__link">Dishwashers</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h3 class="footer__col-title">Company</h3>
+            <ul class="footer__list">
+              <li class="footer__item"><a href="#about" data-route="about" class="footer__link">About Us</a></li>
+              <li class="footer__item"><a href="#serviceareas" data-route="serviceareas" class="footer__link">Service Areas</a></li>
+              <li class="footer__item"><a href="#gallery" data-route="gallery" class="footer__link">Gallery</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h3 class="footer__col-title">Support</h3>
+            <ul class="footer__list">
+              <li class="footer__item"><a href="#home" data-route="home" class="footer__link">FAQs</a></li>
+              <li class="footer__item"><a href="#contact" data-route="contact" class="footer__link">Contact Us</a></li>
+              <li class="footer__item"><a href="tel:+17273866594" class="footer__link">Emergency Service</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer__bottom">
+          <div class="footer__compliance">
+            <strong>Service Guarantee:</strong> We stand by our work with a comprehensive parts and labor warranty for your peace of mind. We service all major residential home appliance manufacturers.
+          </div>
+          <div class="footer__legal">
+            <span>&copy; 2026 Amyan Appliance Service. All rights reserved.</span>
+            <div class="footer__legal-links">
+              <a href="#" class="footer__link">Privacy Policy</a>
+              <a href="#" class="footer__link">Terms of Service</a>
+            </div>
+            <span>Designed by AI</span>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
